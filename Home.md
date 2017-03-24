@@ -13,6 +13,6 @@ If you are unable to generate keys under GPG2 or some other action is not workin
 3. Do not-working scenario - generate 4096 keys as usual .
 4. Run step 2 again so the log file will not be appended with unneeded information by running `scdaemon` in the background.
 5. Undo changes from step 1 - rename/delete or swap `scdaemon.conf` with the backup, so log files will not be generated during day-to-day use.
-6. Attach the log file `scdaemon.log` here in a comment as a file.
+6. Attach the log file `scdaemon.log` in a comment (as a file) to the existing issue or create a new one if it was not registered before.
 
 The log file will be sent further to GPG team.
